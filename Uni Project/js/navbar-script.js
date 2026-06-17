@@ -1,0 +1,8 @@
+window.addEventListener('scroll', function() {
+    const header = document.querySelector('.head');
+    if (window.scrollY > 1) { 
+        header.classList.add('scrolled');
+    } else {
+        header.classList.remove('scrolled');
+    }
+});
